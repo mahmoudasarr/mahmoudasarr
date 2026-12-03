@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm a CS Student</h1>
+<h1 align="center">Hi 👋, I'm a CS Student.</h1>
 <h3 align="center">Cybersecurity Enthusiast | Networking | Linux Enthusiast</h3>
 
 ---
